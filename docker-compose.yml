@@ -1,0 +1,42 @@
+# JUSTICE AI – full stack: PostgreSQL + pgvector, FastAPI API, nginx-served React app
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-justice_ai}
+      POSTGRES_USER: ${POSTGRES_USER:-justice}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-justice} -d ${POSTGRES_DB:-justice_ai}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-justice}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-justice_ai}
+      USE_PGVECTOR: "true"
+      UPLOAD_DIR: /srv/uploads
+    volumes:
+      - uploads:/srv/uploads
+    depends_on:
+      db: { condition: service_healthy }
+
+  web:
+    build: { context: ./frontend }
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    depends_on:
+      api: { condition: service_healthy }
+
+volumes:
+  pgdata:
+  uploads:

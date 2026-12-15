@@ -1,0 +1,11 @@
+.env
+*.db
+uploads/*
+!uploads/.gitkeep
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+venv312/
+venv/
+.venv/

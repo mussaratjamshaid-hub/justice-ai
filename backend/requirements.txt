@@ -1,0 +1,22 @@
+# Versions pinned to the set the test suite was run against.
+fastapi==0.166.0
+uvicorn[standard]==0.54.0
+SQLAlchemy==2.1.10
+alembic==1.20.1
+pydantic==2.13.5
+pydantic-settings==2.16.4
+email-validator==2.4.0
+PyJWT==2.15.0
+bcrypt==5.1.0
+python-multipart==0.0.32
+psycopg[binary]==3.3.10
+pgvector==0.5.1
+google-genai==3.8.0
+httpx==0.29.0
+pymupdf==2.2
+python-docx==1.2.0
+pytesseract==0.3.13
+pillow>=11.0,<14.0
+reportlab==5.0.1
+arabic-reshaper==3.1.0
+python-bidi==0.6.12

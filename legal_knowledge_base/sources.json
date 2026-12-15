@@ -1,0 +1,195 @@
+{
+  "_readme": "Seed records for the legal knowledge base. 'scope_note' is an EDITORIAL summary written by the JUSTICE AI team, NOT statutory text, and deliberately contains no section numbers. To add official text, an administrator uploads the official PDF (e.g. from pakistancode.gov.pk) via Admin → Legal resources; it is chunked, embedded and marked verified_text. verification_status values: verified_text | metadata_only | unverified.",
+  "sources": [
+    {
+      "slug": "peca-2016",
+      "title": "Prevention of Electronic Crimes Act, 2016",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 2016,
+      "categories": ["cybercrime", "harassment"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Ministry of Law and Justice (Pakistan Code)",
+      "verification_status": "metadata_only", "verified_at": "2026-12-09",
+      "notes": "Existence and title confirmed via multiple official/news sources (NCCIA established under this Act). Amended in 2025 – confirm current text.",
+      "scope_note": "Federal law dealing with electronic and cyber crimes in Pakistan, such as unauthorised access to information systems, electronic fraud and forgery, cyber harassment and stalking, misuse of a person's images or identity online, and related investigation powers. Since 2024–2025 investigations under this law are handled by the National Cyber Crime Investigation Agency (NCCIA), which replaced the FIA Cyber Crime Wing. Victims usually report to NCCIA with preserved digital evidence."
+    },
+    {
+      "slug": "harassment-workplace-2010",
+      "title": "Protection against Harassment of Women at the Workplace Act, 2010",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 2010,
+      "categories": ["harassment", "employment"],
+      "official_url": "https://fospah.gov.pk", "publisher": "FOSPAH / Pakistan Code",
+      "verification_status": "metadata_only", "verified_at": "2026-12-09",
+      "notes": "Listed on FOSPAH's official laws page, together with the Protection Against Harassment at Workplace (Amendment) Act, 2022.",
+      "scope_note": "Law requiring organisations to adopt a code of conduct against workplace harassment and to set up an inquiry committee. It provides a complaint mechanism within the organisation and access to an Ombudsperson (FOSPAH at federal level; provincial ombudspersons in provinces). A 2022 amendment broadened the law's coverage. FOSPAH also hears appeals against inquiry committee decisions."
+    },
+    {
+      "slug": "women-property-rights-2020",
+      "title": "Enforcement of Women's Property Rights Act, 2020",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 2020,
+      "categories": ["property", "family"],
+      "official_url": "https://fospah.gov.pk", "publisher": "FOSPAH / Pakistan Code",
+      "verification_status": "metadata_only", "verified_at": "2026-12-09",
+      "notes": "Listed on FOSPAH's official laws page.",
+      "scope_note": "Federal law aimed at protecting women's ownership and possession of property, including inherited property, by allowing complaints to the Ombudsperson (FOSPAH) where a woman is deprived of her property. Territorial application and procedure should be confirmed with a lawyer."
+    },
+    {
+      "slug": "punjab-consumer-protection-2005",
+      "title": "Punjab Consumer Protection Act, 2005",
+      "jurisdiction": "Punjab", "source_type": "statute", "year": 2005,
+      "categories": ["consumer"],
+      "official_url": "https://pcpc.punjab.gov.pk", "publisher": "Government of the Punjab",
+      "verification_status": "metadata_only", "verified_at": "2026-12-09",
+      "notes": "Confirmed via PITB / Punjab Government releases. Amended by the Punjab Consumer Protection (Amendment) Act 2025.",
+      "scope_note": "Provincial law protecting consumers in Punjab against defective products and faulty or deficient services. It establishes District Consumer Courts and consumer protection councils. Consumers usually give written notice to the seller or service provider and keep receipts; claims can be registered online via the Punjab consumer complaint portal. A 2025 amendment extended protections to online transactions and activated councils across districts."
+    },
+    {
+      "slug": "wafaqi-mohtasib-order-1983",
+      "title": "Wafaqi Mohtasib (Ombudsman) Order, 1983 (President's Order No. 1 of 1983)",
+      "jurisdiction": "Federal", "source_type": "ordinance", "year": 1983,
+      "categories": ["civil"],
+      "official_url": "https://www.mohtasib.gov.pk", "publisher": "Wafaqi Mohtasib Secretariat",
+      "verification_status": "metadata_only", "verified_at": "2026-12-09",
+      "notes": "Title confirmed from the Wafaqi Mohtasib Compendium for Investigation.",
+      "scope_note": "Instrument establishing the Federal Ombudsman (Wafaqi Mohtasib) to diagnose, investigate, redress and rectify injustice caused to people through maladministration by federal government agencies. Complaints can be made in English or Urdu, online or in person, free of cost."
+    },
+    {
+      "slug": "punjab-ombudsman-act-1997",
+      "title": "Punjab Office of the Ombudsman Act, 1997",
+      "jurisdiction": "Punjab", "source_type": "statute", "year": 1997,
+      "categories": ["civil"],
+      "official_url": "https://ombudsmanpunjab.gov.pk", "publisher": "Office of the Ombudsman Punjab",
+      "verification_status": "metadata_only", "verified_at": "2026-12-09",
+      "notes": "Referenced in the Ombudsman Punjab Annual Report 2025.",
+      "scope_note": "Provincial law establishing the Ombudsman Punjab, who handles complaints of maladministration, negligence or corrupt practices by Punjab Government departments and agencies. Complaints are free and can be made through the website, mobile app, helpline 1050, post, email or in person."
+    },
+    {
+      "slug": "muslim-family-laws-ordinance-1961",
+      "title": "Muslim Family Laws Ordinance, 1961",
+      "jurisdiction": "Federal", "source_type": "ordinance", "year": 1961,
+      "categories": ["family"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification against Pakistan Code.",
+      "scope_note": "Law regulating aspects of Muslim family life in Pakistan, including registration of marriages (nikah), procedures relating to divorce and notice to the Union Council / Arbitration Council, polygamy permission and maintenance."
+    },
+    {
+      "slug": "family-courts-act-1964",
+      "title": "West Pakistan Family Courts Act, 1964",
+      "jurisdiction": "Federal / Provincial", "source_type": "statute", "year": 1964,
+      "categories": ["family"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Provincial amendments exist; pending administrator verification.",
+      "scope_note": "Law establishing Family Courts with jurisdiction over matters such as dissolution of marriage, dower, maintenance, restitution of conjugal rights, custody and guardianship, and the return of dowry articles. Proceedings typically include pre-trial and post-trial reconciliation stages."
+    },
+    {
+      "slug": "guardians-wards-act-1890",
+      "title": "Guardians and Wards Act, 1890",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 1890,
+      "categories": ["family"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "Law dealing with the appointment of guardians of minors and their property, and with custody disputes. Courts generally consider the welfare of the minor as the paramount consideration."
+    },
+    {
+      "slug": "punjab-rented-premises-2009",
+      "title": "Punjab Rented Premises Act, 2009",
+      "jurisdiction": "Punjab", "source_type": "statute", "year": 2009,
+      "categories": ["tenancy", "property"],
+      "official_url": null, "publisher": "Government of the Punjab",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification; other provinces have separate rent laws.",
+      "scope_note": "Provincial law regulating the relationship between landlords and tenants of rented premises in Punjab, including tenancy agreements, rent, security, eviction proceedings before a Rent Tribunal, and the requirement to follow legal process rather than self-help eviction."
+    },
+    {
+      "slug": "contract-act-1872",
+      "title": "Contract Act, 1872",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 1872,
+      "categories": ["financial", "civil", "employment"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "General law of contracts in Pakistan: formation of valid agreements, free consent, lawful consideration, performance, breach and compensation for loss caused by breach."
+    },
+    {
+      "slug": "specific-relief-act-1877",
+      "title": "Specific Relief Act, 1877",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 1877,
+      "categories": ["property", "civil", "financial"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "Law on civil remedies such as recovery of possession of property, specific performance of contracts, declaratory decrees and injunctions."
+    },
+    {
+      "slug": "transfer-of-property-act-1882",
+      "title": "Transfer of Property Act, 1882",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 1882,
+      "categories": ["property", "tenancy"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "Law governing transfers of immovable property between living persons, including sale, mortgage, lease, exchange and gift."
+    },
+    {
+      "slug": "registration-act-1908",
+      "title": "Registration Act, 1908",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 1908,
+      "categories": ["property"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "Law on registration of documents, especially documents transferring interests in immovable property, and the consequences of non-registration."
+    },
+    {
+      "slug": "civil-procedure-code-1908",
+      "title": "Code of Civil Procedure, 1908",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 1908,
+      "categories": ["civil", "property", "financial"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "Procedural law for civil suits in Pakistan: filing of plaints, summons, written statements, evidence, interim relief, judgments, decrees, appeals and execution."
+    },
+    {
+      "slug": "qanun-e-shahadat-1984",
+      "title": "Qanun-e-Shahadat Order, 1984",
+      "jurisdiction": "Federal", "source_type": "ordinance", "year": 1984,
+      "categories": ["civil", "cybercrime"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "Law of evidence in Pakistan, covering how facts are proved in court, documentary and oral evidence, and the admissibility of electronic and other modern forms of evidence."
+    },
+    {
+      "slug": "negotiable-instruments-act-1881",
+      "title": "Negotiable Instruments Act, 1881",
+      "jurisdiction": "Federal", "source_type": "statute", "year": 1881,
+      "categories": ["financial"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Pending administrator verification.",
+      "scope_note": "Law governing promissory notes, bills of exchange and cheques, including dishonour of cheques and summary recovery proceedings. Dishonour of a cheque issued dishonestly can also have criminal consequences under the Pakistan Penal Code."
+    },
+    {
+      "slug": "payment-of-wages-act-1936",
+      "title": "Payment of Wages Act, 1936",
+      "jurisdiction": "Federal / Provincial", "source_type": "statute", "year": 1936,
+      "categories": ["employment"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "After the 18th Amendment labour is largely a provincial subject; provincial versions may apply. Pending verification.",
+      "scope_note": "Law regulating the timely payment of wages to certain classes of employed persons and limiting unauthorised deductions, with a claims mechanism for delayed or withheld wages."
+    },
+    {
+      "slug": "standing-orders-1968",
+      "title": "Industrial and Commercial Employment (Standing Orders) Ordinance, 1968",
+      "jurisdiction": "Federal / Provincial", "source_type": "ordinance", "year": 1968,
+      "categories": ["employment"],
+      "official_url": "https://pakistancode.gov.pk", "publisher": "Pakistan Code",
+      "verification_status": "unverified", "verified_at": null,
+      "notes": "Provinces have enacted their own versions; pending verification.",
+      "scope_note": "Law setting standard terms of employment for workers in industrial and commercial establishments, including classification of workers, termination, notice and grievance procedures."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "pakistan-citizen-portal",
+    "name": "Pakistan Citizen Portal (PM's Performance Delivery Unit)",
+    "name_ur": "پاکستان سٹیزن پورٹل",
+    "categories": [
+      "other"
+    ],
+    "jurisdiction": "Federal & Provincial",
+    "website": "https://citizenportal.gov.pk",
+    "complaint_url": "https://citizenportal.gov.pk",
+    "phone": "051-9000111 (helpline, as reported by Dawn)",
+    "email": null,
+    "address": "Prime Minister's Performance Delivery Unit, Islamabad",
+    "eligibility": "Citizens (including overseas Pakistanis) with grievances against federal or provincial government organisations and public services.",
+    "guidance": [
+      "Register on the web portal or the mobile app (Android/iOS).",
+      "Choose the government department concerned and describe the grievance clearly.",
+      "Track the complaint status online and give feedback on how it was handled."
+    ],
+    "notes": "Operated by the PM's Performance Delivery Unit (PMDU). The portal had an extended maintenance outage in mid-2025; check availability before relying on it.",
+    "verification_status": "verified",
+    "verification_source": "Wikipedia entry (website citizenportal.gov.pk, PMDU); FBR and Punjab district government pages describing PCP; Dawn report quoting helpline 051-9000111.",
+    "last_verified_at": "2026-12-09"
+  },
+  {
+    "slug": "wafaqi-mohtasib",
+    "name": "Wafaqi Mohtasib (Federal Ombudsman) Secretariat",
+    "name_ur": "وفاقی محتسب سیکرٹریٹ",
+    "categories": [
+      "other"
+    ],
+    "jurisdiction": "Federal",
+    "website": "https://www.mohtasib.gov.pk",
+    "complaint_url": "https://www.mohtasib.gov.pk",
+    "phone": "Helpline 1055; 1056 for children's complaints; +92-51-9216762/63/64",
+    "email": null,
+    "address": "36 Constitution Avenue, G-5/2, Islamabad",
+    "eligibility": "Individuals with grievances about maladministration by federal government agencies (180+ agencies).",
+    "guidance": [
+      "A complaint may be written in English or Urdu.",
+      "Complaints can be lodged online, on the official Form 'A' (downloadable from the website), or at the Secretariat / regional offices.",
+      "The Ombudsman's own guidance says a complaint should not already have been filed on the same subject."
+    ],
+    "notes": "Established in 1983. Its Integrated Complaint Resolution mechanism can automatically transfer unresolved agency complaints to the Ombudsman after 30 days.",
+    "verification_status": "verified",
+    "verification_source": "mohtasib.gov.pk 'How to Lodge Complaint' page; WMS 'Performance at a glance' (helplines 1055/1056); WMS brochure.",
+    "last_verified_at": "2026-12-09"
+  },
+  {
+    "slug": "ombudsman-punjab",
+    "name": "Office of the Ombudsman Punjab",
+    "name_ur": "دفتر محتسب پنجاب",
+    "categories": [
+      "other"
+    ],
+    "jurisdiction": "Punjab",
+    "website": "https://ombudsmanpunjab.gov.pk",
+    "complaint_url": "https://ombudsmanpunjab.gov.pk",
+    "phone": "Helpline 1050",
+    "email": null,
+    "address": "Prof. Ashfaq Ali Khan Road, Lahore (head office); regional offices listed on the website",
+    "eligibility": "Anyone aggrieved by maladministration, negligence or corrupt practice by a Punjab Government department or agency.",
+    "guidance": [
+      "Complaints can be lodged free of cost via the website, the OPMIS mobile app, email, post, helpline 1050 or in person.",
+      "Overseas Pakistanis can use the dedicated overseas complaint facility.",
+      "Status updates are provided by SMS/email; final orders can be viewed in the app."
+    ],
+    "notes": "Constituted under the Punjab Office of the Ombudsman Act, 1997.",
+    "verification_status": "verified",
+    "verification_source": "Ombudsman Punjab Annual Reports 2024 & 2025 (via theioi.org); Pakistan Press Foundation report naming ombudsmanpunjab.gov.pk and helpline 1050; APP report.",
+    "last_verified_at": "2026-12-09"
+  },
+  {
+    "slug": "nccia",
+    "name": "National Cyber Crime Investigation Agency (NCCIA)",
+    "name_ur": "نیشنل سائبر کرائم انویسٹی گیشن ایجنسی",
+    "categories": [
+      "cybercrime",
+      "harassment",
+      "financial"
+    ],
+    "jurisdiction": "Federal",
+    "website": "https://nccia.gov.pk",
+    "complaint_url": "https://complaint.nccia.gov.pk",
+    "phone": "Helpline 1799 (24/7)",
+    "email": null,
+    "address": "Headquarters, Islamabad; Cybercrime Reporting Centres in major cities",
+    "eligibility": "Victims of cybercrime: online fraud, hacking, cyber harassment, blackmail, impersonation / fake accounts, data theft.",
+    "guidance": [
+      "Preserve original evidence (screenshots, links, numbers, transaction IDs) – do not delete or edit it.",
+      "File online through the NCCIA complaint portal, call 1799, use the NCCIA Cyber Information App, or visit a Cybercrime Reporting Centre.",
+      "Since 2025, police helpline 15 systems are also linked to NCCIA for routing cyber complaints."
+    ],
+    "notes": "The FIA Cyber Crime Wing (NR3C) was dissolved and its functions moved to NCCIA. Older 'FIA cybercrime complaint' links may no longer be current.",
+    "verification_status": "verified",
+    "verification_source": "Bloom Pakistan citing NCCIA official channels (complaint.nccia.gov.pk, 1799); Dawn & Daily Pakistan on dissolution of the FIA Cyber Crime Wing; The News (Nov 2026) on the Cyber Information App.",
+    "last_verified_at": "2026-12-09"
+  },
+  {
+    "slug": "fospah",
+    "name": "Federal Ombudsperson Secretariat for Protection Against Harassment (FOSPAH)",
+    "name_ur": "وفاقی محتسب برائے تحفظِ ہراسانی",
+    "categories": [
+      "harassment",
+      "workplace",
+      "property"
+    ],
+    "jurisdiction": "Federal",
+    "website": "https://fospah.gov.pk",
+    "complaint_url": "https://fospah.gov.pk",
+    "phone": "03444 367 367; +92 51 9218845",
+    "email": "complaints@fospah.gov.pk",
+    "address": "First Floor, LG&RD Complex, Behind SBP, Opposite ILO, Sector G-5/2, Islamabad",
+    "eligibility": "Complaints of harassment at the workplace under the Protection against Harassment of Women at the Workplace Act, 2010, and complaints under the Enforcement of Women's Property Rights Act, 2020.",
+    "guidance": [
+      "Complaints can be submitted through the online Complaint Management System / mobile app (launched August 2026), by email, or at FOSPAH offices.",
+      "An appeal against an organisational inquiry committee's decision can be filed with FOSPAH within 30 days of that decision (per FOSPAH's published code of conduct summary).",
+      "Keep a written record of each incident with dates and witnesses."
+    ],
+    "notes": "Provincial ombudspersons for harassment also exist; jurisdiction depends on the workplace.",
+    "verification_status": "verified",
+    "verification_source": "fospah.gov.pk contact pages and laws list; PID press release No. 314 (27 Aug 2026); FOSPAH abridged Code of Conduct PDF.",
+    "last_verified_at": "2026-12-09"
+  },
+  {
+    "slug": "punjab-consumer-protection",
+    "name": "Punjab Consumer Protection Council – Online Consumer Complaint Portal",
+    "name_ur": "پنجاب صارف تحفظ کونسل",
+    "categories": [
+      "consumer"
+    ],
+    "jurisdiction": "Punjab",
+    "website": "https://pcpc.punjab.gov.pk",
+    "complaint_url": "https://consumerservice.punjab.gov.pk",
+    "phone": null,
+    "email": null,
+    "address": "Directorate of Consumer Protection Council, Lahore",
+    "eligibility": "Consumers in Punjab with complaints about defective products or faulty services under the Punjab Consumer Protection Act, 2005.",
+    "guidance": [
+      "Register on the consumer complaint portal and upload receipts and supporting evidence.",
+      "After online filing, the registrar of the relevant consumer court contacts the complainant for further proceedings (as reported at launch).",
+      "District consumer protection councils were expanded in 2025 under the Punjab Consumer Protection (Amendment) Act 2025."
+    ],
+    "notes": "Other provinces and ICT have their own consumer laws and forums.",
+    "verification_status": "verified",
+    "verification_source": "PITB news pages (portal consumerservice.punjab.gov.pk; PCPC website pcpc.punjab.gov.pk); Punjab Government press release; TechJuice reports.",
+    "last_verified_at": "2026-12-09"
+  },
+  {
+    "slug": "pta-cms",
+    "name": "Pakistan Telecommunication Authority – Complaint Management System",
+    "name_ur": "پی ٹی اے شکایتی نظام",
+    "categories": [
+      "consumer",
+      "cybercrime"
+    ],
+    "jurisdiction": "Federal",
+    "website": "https://www.pta.gov.pk",
+    "complaint_url": "https://complaint.pta.gov.pk/RegisterComplaint.aspx",
+    "phone": "0800-55055 (toll free)",
+    "email": null,
+    "address": "Consumer Protection Division, PTA Headquarters, Islamabad",
+    "eligibility": "Telecom consumers (mobile/internet service problems, device registration/DIRBS, stolen handsets) and reports of unlawful online content.",
+    "guidance": [
+      "First complain to your telecom operator and note the operator's reference number.",
+      "If unresolved, register with PTA's CMS online or through the PTA CMS mobile app.",
+      "For harmful online content, report it to the platform first, then use PTA's web content complaint category."
+    ],
+    "notes": null,
+    "verification_status": "verified",
+    "verification_source": "PTA press releases on its CMS and mobile app; PTA FAQs; APP report citing complaint.pta.gov.pk.",
+    "last_verified_at": "2026-12-09"
+  },
+  {
+    "slug": "punjab-labour-department",
+    "name": "Labour & Human Resource Department, Government of the Punjab",
+    "name_ur": "محکمہ محنت و افرادی قوت پنجاب",
+    "categories": [
+      "workplace"
+    ],
+    "jurisdiction": "Punjab",
+    "website": "https://labour.punjab.gov.pk",
+    "complaint_url": null,
+    "phone": null,
+    "email": null,
+    "address": null,
+    "eligibility": "Workers in establishments regulated by Punjab labour laws (e.g. wage and working-condition issues).",
+    "guidance": [
+      "Contact details and complaint procedure have NOT yet been verified by the JUSTICE AI team.",
+      "Confirm the correct labour office or labour court with a lawyer or the department directly."
+    ],
+    "notes": "Listed for completeness. Pending verification – do not rely on this entry without checking the official website.",
+    "verification_status": "pending",
+    "verification_source": null,
+    "last_verified_at": null
+  }
+]
